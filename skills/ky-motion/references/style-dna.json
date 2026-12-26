@@ -1,0 +1,87 @@
+{
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "libx264",
+    "crf": 20,
+    "pix_fmt": "yuv420p"
+  },
+  "blender": {
+    "view_transform": "Standard",
+    "ortho_sensor_fit": "HORIZONTAL",
+    "default_samples": 16
+  },
+  "palette": {
+    "grass": "#B8D89A",
+    "asphalt": "#7D8287",
+    "floodwater": "#5A4E42",
+    "night_sky": "#141D2E",
+    "wall": "#D8C6A6",
+    "roof": "#E86A38",
+    "studio": "#EFEFEF",
+    "hud_bg": "#FFFFFF",
+    "hud_border": "#181818",
+    "badge_bg": "#181818",
+    "accent_yellow": "#F7C948",
+    "gold": "#F6C844",
+    "red": "#E54D3E",
+    "blue": "#3B66B8",
+    "green": "#2E9E5B",
+    "text": "#181818",
+    "muted": "#7A7A7A"
+  },
+  "modes": {
+    "story-drama": {
+      "camera": "PERSP",
+      "avg_shot_sec": 3.2,
+      "subtitle_style": "karaoke_yellow"
+    },
+    "explainer-cutaway": {
+      "camera": "ORTHO",
+      "avg_shot_sec": 5.5,
+      "subtitle_style": "karaoke_pill"
+    },
+    "what-if-doc": {
+      "camera": "PERSP",
+      "avg_shot_sec": 2.8,
+      "subtitle_style": "punch_caps"
+    },
+    "ironic-fable": {
+      "camera": "PERSP",
+      "avg_shot_sec": 3.5,
+      "subtitle_style": "karaoke_yellow"
+    }
+  },
+  "layout_px": {
+    "hud_card": {
+      "x": 70,
+      "y": 95,
+      "w": 940,
+      "radius": 24,
+      "border_w": 3,
+      "padding": 28
+    },
+    "stage": {
+      "safe_top": 350,
+      "safe_bottom": 1250
+    },
+    "subtitle": {
+      "y_center": 1360,
+      "max_w": 920,
+      "font_size": 56,
+      "stroke_w": 7
+    }
+  },
+  "animation": {
+    "pop_in_ms": 240,
+    "stagger_ms": 60,
+    "camera_move_ms": 750,
+    "camera_easing": "easeInOutCubic"
+  },
+  "audio": {
+    "voice_target_lufs": -14,
+    "bgm_volume": 0.14,
+    "sfx_gain_db": -6
+  }
+}

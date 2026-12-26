@@ -1,0 +1,24 @@
+{
+  "mode": "story-drama",
+  "title": "Contoh KY Motion",
+  "hud_value": "GANG MELATI",
+  "subtitle_style": "karaoke_yellow",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "samples": 16,
+  "duration_seconds": 4.0,
+  "tts_voice": "id-ID-ArdiNeural",
+  "tts_rate": "-5%",
+  "auto_bgm": true,
+  "overlays": [
+    {
+      "type": "badge",
+      "text": "ILUSTRASI",
+      "start": 1.5,
+      "end": 3.5,
+      "y": 130
+    }
+  ],
+  "output": "output/demo_ky_motion.mp4"
+}
